@@ -4,66 +4,161 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clearline Hospitality | Hospitality Finance</title>
-<meta name="description" content="AI-powered accounting and finance for boutique hotels, restaurants and private clubs, with experienced people behind the numbers. Launching soon.">
+<meta name="description" content="AI-powered accounting, daily reporting and advisory for hotels, restaurants and private clubs, with experienced hospitality finance people behind the numbers.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2312263A'/%3E%3Crect x='8' y='10' width='34' height='5' rx='1' fill='%23fff'/%3E%3Crect x='8' y='21' width='24' height='5' rx='1' fill='%23fff'/%3E%3Crect x='8' y='43' width='48' height='9' rx='1' fill='%231F8A84'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600&display=swap">
 <style>
-:root{--navy:#12263A;--teal:#1F8A84;--mist:#C9D2D9;--ink:#4A5560}
+:root{--navy:#12263A;--teal:#1F8A84;--mist:#C9D2D9}
 *{box-sizing:border-box}
-html,body{margin:0;height:100%}
-body{background:var(--navy);color:#fff;font-family:Inter,system-ui,sans-serif;display:flex;flex-direction:column;min-height:100vh}
-main{flex:1;display:flex;align-items:center;justify-content:center;padding:24px 20px 64px}
-.wrap{max-width:920px;width:100%}
-.logo{display:flex;align-items:center;gap:16px;margin-bottom:56px}
-.logo svg{width:64px;height:64px;flex:none}
-.name{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:40px;letter-spacing:-0.5px;line-height:1}
-.sub{font-size:11px;font-weight:600;letter-spacing:2.6px;color:var(--mist);margin-top:6px}
-h1{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(36px,6vw,56px);letter-spacing:-1px;line-height:1.05;margin:0 0 20px}
-.bar{width:72px;height:5px;border-radius:3px;background:var(--teal);margin-bottom:24px}
-p{font-size:18px;line-height:1.6;color:var(--mist);margin:0 0 16px;max-width:600px}
-.services{list-style:none;padding:0;margin:32px 0 40px;display:flex;flex-wrap:wrap;gap:10px}
-.services li{border:1px solid rgba(201,210,217,.35);border-radius:999px;padding:8px 14px;font-size:14px;color:#fff}
-.cta{display:inline-flex;align-items:center;gap:8px;background:var(--teal);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:8px;min-height:44px}
-.cta:hover{background:#18736E}
-.soon{display:inline-block;font-size:12px;font-weight:600;letter-spacing:2px;color:var(--teal);background:rgba(31,138,132,.12);border-radius:4px;padding:6px 10px;margin-bottom:20px}
+html,body{margin:0}
+body{background:var(--navy);color:#fff;font-family:Inter,system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+a{color:#fff}
 header{max-width:960px;width:100%;margin:0 auto;padding:28px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.hlogo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
-.hlogo svg{width:40px;height:40px;flex:none}
-.hname{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:24px;letter-spacing:-0.3px;line-height:1}
-.hsub{font-size:9px;font-weight:600;letter-spacing:2.2px;color:var(--mist);margin-top:4px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.logo svg{width:40px;height:40px;flex:none}
+.name{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:24px;letter-spacing:-0.3px;line-height:1}
+.sub{font-size:9px;font-weight:600;letter-spacing:2.2px;color:var(--mist);margin-top:4px}
 nav{display:flex;gap:24px}
 nav a{text-decoration:none;font-size:15px;font-weight:600;color:var(--mist);padding:10px 0}
 nav a:hover,nav a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 var(--teal)}
+main{flex:1;max-width:960px;width:100%;margin:0 auto;padding:32px 20px 64px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:2px;color:var(--teal);margin-bottom:16px}
+h1{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(34px,5.5vw,52px);letter-spacing:-1px;line-height:1.08;margin:0 0 20px;max-width:760px}
+.bar{width:72px;height:5px;border-radius:3px;background:var(--teal);margin-bottom:28px}
+h2{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:26px;letter-spacing:-0.4px;margin:0 0 14px}
+p{font-size:18px;line-height:1.65;color:var(--mist);margin:0 0 16px;max-width:680px}
+section{margin-top:64px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin-top:24px}
+.card{border:1px solid rgba(201,210,217,.22);border-radius:12px;padding:24px;background:rgba(255,255,255,.03)}
+.card h3{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;margin:0 0 8px}
+.card p{font-size:15px;line-height:1.6;margin:0}
+.num{font-family:'Space Grotesk',sans-serif;color:var(--teal);font-size:14px;font-weight:600;margin-bottom:10px;display:block}
+.who{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.who li{border:1px solid rgba(201,210,217,.35);border-radius:999px;padding:8px 14px;font-size:14px}
+.cta{display:inline-flex;align-items:center;background:var(--teal);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:8px;min-height:44px;margin-top:8px}
+.cta:hover{background:#18736E}
 footer{padding:24px 16px;text-align:center;font-size:13px;color:var(--mist);opacity:.8}
-@media (max-width:480px){.name{font-size:32px}.logo{margin-bottom:40px}p{font-size:16px}}
+@media (max-width:480px){p{font-size:16px}nav{gap:18px}}
+
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:40px 0 24px}
+.hero h1{font-size:clamp(38px,6vw,60px);margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.lede{font-size:20px;line-height:1.6;color:var(--mist);max-width:560px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ghost{background:transparent;border:1px solid rgba(201,210,217,.5)}
+.ghost:hover{background:rgba(255,255,255,.06)}
+.soon{display:inline-block;font-size:12px;font-weight:600;letter-spacing:2px;color:var(--teal);background:rgba(31,138,132,.12);border-radius:4px;padding:6px 10px;margin-bottom:20px}
+.flash{background:#0D1C2B;border:1px solid rgba(201,210,217,.2);border-radius:16px;padding:22px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.fhead{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mist);margin-bottom:16px}
+.fhead b{color:#fff;font-size:14px}
+.tag{font-size:10px;letter-spacing:1.5px;font-weight:600;color:var(--mist);border:1px solid rgba(201,210,217,.3);border-radius:4px;padding:3px 6px}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi{background:rgba(255,255,255,.04);border-radius:10px;padding:14px}
+.kpi span{display:block;font-size:12px;color:var(--mist)}
+.kpi strong{display:block;font-family:'Space Grotesk',sans-serif;font-size:24px;margin:4px 0 2px}
+.kpi small{font-size:12px}
+.up{color:#5FD3B4}.down{color:#F2A66B}
+.alert{margin-top:12px;border-left:3px solid #F2A66B;background:rgba(242,166,107,.08);border-radius:6px;padding:12px 14px;font-size:13px;line-height:1.5;color:#fff}
+.alert span{display:block;font-size:11px;font-weight:600;letter-spacing:1.5px;color:#F2A66B;margin-bottom:4px}
+.cap{font-size:11px;color:var(--mist);opacity:.7;margin-top:10px;text-align:right}
+.lead{max-width:720px}
+.pain{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:28px}
+.pain div{border-top:3px solid var(--teal);padding-top:16px}
+.pain h3{font-family:'Space Grotesk',sans-serif;font-size:20px;margin:0 0 8px}
+.pain p{font-size:15px;margin:0}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+.steps .card{position:relative}
+.steps .card:before{counter-increment:s;content:counter(s,decimal-leading-zero);font-family:'Space Grotesk',sans-serif;color:var(--teal);font-size:14px;font-weight:600;display:block;margin-bottom:10px}
+.card a.more{display:inline-block;margin-top:12px;font-size:14px;font-weight:600;color:#fff;text-decoration:none}
+.card a.more:hover{text-decoration:underline}
+.final{text-align:center;margin-top:80px;padding:48px 24px;border-radius:16px;background:linear-gradient(135deg,rgba(31,138,132,.22),rgba(31,138,132,.05));border:1px solid rgba(31,138,132,.4)}
+.final p{margin:0 auto 20px}
+.final .btns{justify-content:center}
+@media (max-width:860px){.hero{grid-template-columns:1fr;gap:32px}}
 </style>
 </head>
 <body>
 <header>
-<a class="hlogo" href="/" aria-label="Clearline Hospitality home">
+<a class="logo" href="/" aria-label="Clearline Hospitality home">
 <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="10" width="34" height="5" rx="1" fill="#fff"/><rect x="8" y="21" width="24" height="5" rx="1" fill="#fff"/><rect x="8" y="43" width="48" height="9" rx="1" fill="#1F8A84"/></svg>
-<div><div class="hname">Clearline</div><div class="hsub">HOSPITALITY FINANCE</div></div>
+<div><div class="name">Clearline</div><div class="sub">HOSPITALITY FINANCE</div></div>
 </a>
-<nav><a href="/" aria-current="page">Home</a><a href="/services.html">Services</a><a href="/about.html">About</a></nav>
+<nav><a href="/" aria-current="page">Home</a><a href="/services.html">Services</a><a href="/about.html">About</a><a href="/insights.html">Insights</a></nav>
 </header>
 <main>
-<div class="wrap">
+<div class="hero">
+<div>
 <div class="soon">LAUNCHING SOON</div>
-<h1>A clear view of your numbers.</h1>
+<h1>Know where your money is going <em>before</em> the month is over.</h1>
 <div class="bar"></div>
-<p>Clearline is an accounting and finance firm built for boutique hotels, restaurants and private clubs.</p>
-<p>AI-powered bookkeeping gives owners and operators faster closes and cleaner books. Experienced hospitality finance leaders turn those numbers into insight and guidance for better decisions.</p>
-<ul class="services">
-<li>Bookkeeping &amp; month-end close</li>
-<li>Reporting with hospitality statistics</li>
-<li>Cleanup &amp; catch-up</li>
-<li>Pre-opening &amp; system transitions</li>
-<li>Advisory</li>
+<p class="lede">Clearline gives hotels, restaurants and private clubs accurate numbers every day, not weeks after month-end. AI does the heavy lifting. Experienced hospitality finance people turn it into insight you can act on.</p>
+<div class="btns"><a class="cta" href="/services.html">See what we do</a><a class="cta ghost" href="/about.html">Why Clearline</a></div>
+</div>
+<div class="flash" aria-label="Example of a daily flash report">
+<div class="fhead"><b>Daily flash &middot; Tuesday</b><span class="tag">SAMPLE</span></div>
+<div class="kpis">
+<div class="kpi"><span>Revenue</span><strong>$48,230</strong><small class="up">&#9650; 4.2% vs budget</small></div>
+<div class="kpi"><span>Cash on hand</span><strong>$212K</strong><small class="up">Reconciled today</small></div>
+<div class="kpi"><span>Labor % of revenue</span><strong>31.8%</strong><small class="down">&#9650; 2.1 pts vs target</small></div>
+<div class="kpi"><span>Gross margin</span><strong>68.4%</strong><small class="up">&#9650; 0.6 pts MTD</small></div>
+</div>
+<div class="alert"><span>FLAGGED FOR REVIEW</span>Restaurant comps are up 38% on the last four Tuesdays. Most trace to one manager code.</div>
+<div class="cap">Illustrative example with sample data</div>
+</div>
+</div>
+
+<section>
+<div class="lead">
+<h2>Most operators find problems a month too late.</h2>
+<p>The P&amp;L arrives weeks after month-end. By then, the overtime has been paid, the comps have been given away and the supplier's price increase has gone through three more invoices.</p>
+</div>
+<div class="pain">
+<div><h3>Late numbers</h3><p>Decisions get made on last month's results, or on gut feel.</p></div>
+<div><h3>Quiet leaks</h3><p>Comps, discounts, card fees and creeping costs add up where no one is looking.</p></div>
+<div><h3>Reports, not answers</h3><p>You can see what happened, but not why, or how you compare with anyone else.</p></div>
+</div>
+</section>
+
+<section>
+<h2>How Clearline works</h2>
+<p>The speed of AI, with the judgment of people who have run hospitality finance.</p>
+<div class="steps">
+<div class="card"><h3>We connect to your systems</h3><p>PMS, POS, payroll, bank and card processors are brought into one set of books, set up to your industry's reporting standard.</p></div>
+<div class="card"><h3>AI works every day</h3><p>Income audit, deposits, cash reconciliation and coding happen daily, with anything unusual flagged right away.</p></div>
+<div class="card"><h3>People turn it into insight</h3><p>Our hospitality finance professionals review what matters, benchmark your results and help you decide what to do about them.</p></div>
+</div>
+</section>
+
+<section>
+<h2>What we take care of</h2>
+<div class="grid">
+<div class="card"><h3>Daily audits and flash reporting</h3><p>Income, deposits and cash checked daily, with a near real-time view of revenue, cash, labor and margin.</p><a class="more" href="/services.html">Learn more &rarr;</a></div>
+<div class="card"><h3>Bookkeeping and fast close</h3><p>Accurate books kept current, and a reliable month-end close in USALI, USAR or club format.</p><a class="more" href="/services.html">Learn more &rarr;</a></div>
+<div class="card"><h3>Profit and pricing insight</h3><p>Flow-through, menu mix, benchmarking and competitor pricing, so less profit slips away.</p><a class="more" href="/services.html">Learn more &rarr;</a></div>
+<div class="card"><h3>Receivables and payables</h3><p>Faster collections, controlled payments and card fees reviewed, for stronger cash flow.</p><a class="more" href="/services.html">Learn more &rarr;</a></div>
+<div class="card"><h3>Sales and occupancy tax</h3><p>Monthly returns prepared and filed, with tax-exempt stays properly documented.</p><a class="more" href="/services.html">Learn more &rarr;</a></div>
+<div class="card"><h3>Projects and training</h3><p>Pre-opening, system transitions, financial modeling and finance training for your managers.</p><a class="more" href="/services.html">Learn more &rarr;</a></div>
+</div>
+</section>
+
+<section>
+<h2>Built for hospitality</h2>
+<ul class="who">
+<li>Boutique and independent hotels</li>
+<li>Hotel management companies</li>
+<li>Restaurants and restaurant groups</li>
+<li>Private clubs</li>
+<li>Owners and asset managers</li>
+<li>Pre-opening projects</li>
 </ul>
-<a class="cta" href="https://www.linkedin.com/company/clearline-hospitality">Follow us on LinkedIn</a>
-<a class="cta" href="/services.html" style="background:transparent;border:1px solid rgba(201,210,217,.5);margin-left:8px">See our services</a>
+</section>
+
+<div class="final">
+<h2>See your numbers clearly.</h2>
+<p>We're launching soon. Follow along for updates and practical finance insights for hotels, restaurants and clubs.</p>
+<div class="btns"><a class="cta" href="https://www.linkedin.com/company/clearline-hospitality">Follow us on LinkedIn</a><a class="cta ghost" href="/insights.html">Read our insights</a></div>
 </div>
 </main>
 <footer>&copy; 2026 Clearline Hospitality</footer>
