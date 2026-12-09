@@ -14,7 +14,7 @@
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
 body{background:var(--navy);color:#fff;font-family:Inter,system-ui,sans-serif;display:flex;flex-direction:column;min-height:100vh}
-main{flex:1;display:flex;align-items:center;justify-content:center;padding:48px 16px}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:24px 20px 64px}
 .wrap{max-width:720px;width:100%}
 .logo{display:flex;align-items:center;gap:16px;margin-bottom:56px}
 .logo svg{width:64px;height:64px;flex:none}
@@ -28,17 +28,28 @@ p{font-size:18px;line-height:1.6;color:var(--mist);margin:0 0 16px;max-width:600
 .cta{display:inline-flex;align-items:center;gap:8px;background:var(--teal);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:8px;min-height:44px}
 .cta:hover{background:#18736E}
 .soon{display:inline-block;font-size:12px;font-weight:600;letter-spacing:2px;color:var(--teal);background:rgba(31,138,132,.12);border-radius:4px;padding:6px 10px;margin-bottom:20px}
+header{max-width:960px;width:100%;margin:0 auto;padding:28px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.hlogo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.hlogo svg{width:40px;height:40px;flex:none}
+.hname{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:24px;letter-spacing:-0.3px;line-height:1}
+.hsub{font-size:9px;font-weight:600;letter-spacing:2.2px;color:var(--mist);margin-top:4px}
+nav{display:flex;gap:24px}
+nav a{text-decoration:none;font-size:15px;font-weight:600;color:var(--mist);padding:10px 0}
+nav a:hover,nav a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 var(--teal)}
 footer{padding:24px 16px;text-align:center;font-size:13px;color:var(--mist);opacity:.8}
 @media (max-width:480px){.name{font-size:32px}.logo{margin-bottom:40px}p{font-size:16px}}
 </style>
 </head>
 <body>
+<header>
+<a class="hlogo" href="/" aria-label="Clearline Hospitality home">
+<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="10" width="34" height="5" rx="1" fill="#fff"/><rect x="8" y="21" width="24" height="5" rx="1" fill="#fff"/><rect x="8" y="43" width="48" height="9" rx="1" fill="#1F8A84"/></svg>
+<div><div class="hname">Clearline</div><div class="hsub">HOSPITALITY FINANCE</div></div>
+</a>
+<nav><a href="/" aria-current="page">Home</a><a href="/services.html">Services</a><a href="/about.html">About</a></nav>
+</header>
 <main>
 <div class="wrap">
-<div class="logo">
-<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="10" width="34" height="5" rx="1" fill="#fff"/><rect x="8" y="21" width="24" height="5" rx="1" fill="#fff"/><rect x="8" y="43" width="48" height="9" rx="1" fill="#1F8A84"/></svg>
-<div><div class="name">Clearline</div><div class="sub">HOSPITALITY FINANCE</div></div>
-</div>
 <div class="soon">LAUNCHING SOON</div>
 <h1>A clear view of your numbers.</h1>
 <div class="bar"></div>
@@ -52,7 +63,7 @@ footer{padding:24px 16px;text-align:center;font-size:13px;color:var(--mist);opac
 <li>Advisory</li>
 </ul>
 <a class="cta" href="https://www.linkedin.com/company/clearline-hospitality">Follow us on LinkedIn</a>
-<a class="cta" href="/about.html" style="background:transparent;border:1px solid rgba(201,210,217,.5);margin-left:8px">About Clearline</a>
+<a class="cta" href="/services.html" style="background:transparent;border:1px solid rgba(201,210,217,.5);margin-left:8px">See our services</a>
 </div>
 </main>
 <footer>&copy; 2026 Clearline Hospitality</footer>
